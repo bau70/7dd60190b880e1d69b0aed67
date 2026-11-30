@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Il nostro Avvento</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/stile.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="garland" aria-hidden="true"></div>
+
+  <main class="wrap narrow">
+    <header class="hero compact">
+      <div data-kitty></div>
+      <p class="script" id="weekday"></p>
+      <h1 class="big-date" id="date"></h1>
+    </header>
+
+    <section class="card" id="locked" hidden>
+      <h2 id="locked-title"></h2>
+      <p id="locked-text"></p>
+      <p>Niente sbirciatine.</p>
+    </section>
+
+    <div id="content" hidden>
+      <h2 id="title"></h2>
+
+      <button class="gift" id="gift" type="button">
+        <svg viewBox="0 0 200 180" aria-hidden="true">
+          <rect class="g-box" x="30" y="76" width="140" height="94" rx="10"/>
+          <rect class="g-ribbon" x="88" y="76" width="24" height="94"/>
+          <g class="g-lid">
+            <rect class="g-box" x="20" y="52" width="160" height="32" rx="8"/>
+            <rect class="g-ribbon" x="88" y="52" width="24" height="32"/>
+            <path class="g-ribbon" d="M100 52 C70 8 36 30 58 46 C68 53 86 52 100 52 C130 8 164 30 142 46 C132 53 114 52 100 52 Z"/>
+          </g>
+        </svg>
+        <span class="button">Tocca per aprire il regalo</span>
+      </button>
+
+      <div class="video-frame" id="video-frame" tabindex="-1" hidden></div>
+
+      <section class="card reveal">
+        <p id="message"></p>
+        <p class="script" id="signature"></p>
+      </section>
+
+      <section aria-labelledby="photos-title">
+        <h2 id="photos-title" class="reveal">Noi due</h2>
+        <div class="photos" id="photos"></div>
+      </section>
+    </div>
+
+    <nav class="day-nav" aria-label="Altri giorni">
+      <a id="prev" class="nav-link">&larr; <span></span></a>
+      <a id="home-link" class="button">Calendario</a>
+      <a id="next" class="nav-link"><span></span> &rarr;</a>
+    </nav>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/comune.js"></script>
+  <script src="js/giorno.js"></script>
+</body>
+</html>

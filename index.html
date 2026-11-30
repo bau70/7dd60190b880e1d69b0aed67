@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Il nostro Avvento</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/stile.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="garland" aria-hidden="true"></div>
+
+  <main class="wrap">
+    <header class="hero">
+      <div data-kitty></div>
+      <h1>Il nostro calendario dell'Avvento</h1>
+      <p class="subtitle">Dall'1 al 25 dicembre, un piccolo regalo al giorno.</p>
+      <a class="button" href="#days">Apri il calendario</a>
+    </header>
+
+    <section id="days" aria-labelledby="days-title">
+      <h2 id="days-title" class="reveal">Le 25 caselle</h2>
+      <ol class="calendar" id="calendar"></ol>
+    </section>
+
+    <section aria-labelledby="photos-title">
+      <h2 id="photos-title" class="reveal">Noi due</h2>
+      <div class="photos" id="photos"></div>
+    </section>
+
+    <footer class="script" id="signature"></footer>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/comune.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
