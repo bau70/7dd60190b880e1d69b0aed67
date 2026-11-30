@@ -1,4 +1,402 @@
 {
-  "video": {},
-  "foto": {}
+  "video": {
+    "10": {
+      "file": "video-10-c0328ad3091a95b548767133.bin",
+      "type": "video/mp4"
+    },
+    "12": {
+      "file": "video-12-b968762188a74255be52f313.bin",
+      "type": "video/mp4"
+    },
+    "13": {
+      "file": "video-13-ec2ab4ab35031bcc7f320079.bin",
+      "type": "video/mp4"
+    },
+    "15": {
+      "file": "video-15-f459c31954130bfd4895924c.bin",
+      "type": "video/mp4"
+    },
+    "16": {
+      "file": "video-16-bf88e87ff1b4891852d76ed2.bin",
+      "type": "video/mp4"
+    },
+    "17": {
+      "file": "video-17-c8c4ca78d34112734846ae44.bin",
+      "type": "video/mp4"
+    },
+    "19": {
+      "file": "video-19-2814d67385f48427b2936b9f.bin",
+      "type": "video/mp4"
+    },
+    "20": {
+      "file": "video-20-09e41f4f670eb5abe6022aea.bin",
+      "type": "video/mp4"
+    },
+    "21": {
+      "file": "video-21-5f405f4e456a56fa83498ea1.bin",
+      "type": "video/mp4"
+    },
+    "22": {
+      "file": "video-22-3c3d31c3e429dc5fdd5f49ef.bin",
+      "type": "video/mp4"
+    },
+    "23": {
+      "file": "video-23-02dbba00ab9c3b5f641bd40f.bin",
+      "type": "video/mp4"
+    },
+    "24": {
+      "file": "video-24-aca6dddbfbdfc012dedd475e.bin",
+      "type": "video/mp4"
+    },
+    "25": {
+      "file": "video-25-94b59bb4af28cf5f33c396dc.bin",
+      "type": "video/mp4"
+    },
+    "01": {
+      "file": "video-01-0ff723c51ecc3c164833fbdc.bin",
+      "type": "video/mp4"
+    },
+    "02": {
+      "file": "video-02-5071a6529a9ac7b8b6e9a5f5.bin",
+      "type": "video/mp4"
+    },
+    "03": {
+      "file": "video-03-ff0363a7ff50733964033975.bin",
+      "type": "video/mp4"
+    },
+    "04": {
+      "file": "video-04-57a96967aa4fc5e705f08f48.bin",
+      "type": "video/mp4"
+    },
+    "05": {
+      "file": "video-05-b0d3ac89e4e042163636d2f7.bin",
+      "type": "video/mp4"
+    },
+    "06": {
+      "file": "video-06-20ce43edcb36f45a41fd2778.bin",
+      "type": "video/mp4"
+    },
+    "07": {
+      "file": "video-07-a058a55c4a570c8e037a0426.bin",
+      "type": "video/mp4"
+    },
+    "08": {
+      "file": "video-08-36c01c2f75a2ab38816e6fd6.bin",
+      "type": "video/mp4"
+    }
+  },
+  "foto": {
+    "01-1": {
+      "file": "foto-01-1-3dab5aaad7016b1c0a0f99d9.bin",
+      "type": "image/jpeg"
+    },
+    "01-2": {
+      "file": "foto-01-2-e71fe08b9a829cc5f784e556.bin",
+      "type": "image/jpeg"
+    },
+    "01-3": {
+      "file": "foto-01-3-d6655084e81e8c242e6343a7.bin",
+      "type": "image/jpeg"
+    },
+    "02-1": {
+      "file": "foto-02-1-5f685af92c62b1936eb64526.bin",
+      "type": "image/jpeg"
+    },
+    "02-2": {
+      "file": "foto-02-2-c571174a3ac9a69ca29718a9.bin",
+      "type": "image/jpeg"
+    },
+    "02-3": {
+      "file": "foto-02-3-5004856082af49155cd7cf66.bin",
+      "type": "image/jpeg"
+    },
+    "03-1": {
+      "file": "foto-03-1-0fd58b6c26396ebf461d4e5d.bin",
+      "type": "image/jpeg"
+    },
+    "03-2": {
+      "file": "foto-03-2-ba25e35101eb0445b5ea9930.bin",
+      "type": "image/jpeg"
+    },
+    "03-3": {
+      "file": "foto-03-3-1fc155b257b31528e9e86bca.bin",
+      "type": "image/jpeg"
+    },
+    "04-1": {
+      "file": "foto-04-1-aaa480914d233498e700caa2.bin",
+      "type": "image/jpeg"
+    },
+    "04-2": {
+      "file": "foto-04-2-3fc5fd948038507b0da11252.bin",
+      "type": "image/jpeg"
+    },
+    "04-3": {
+      "file": "foto-04-3-aafcab0af0ed94f95eecdc79.bin",
+      "type": "image/jpeg"
+    },
+    "05-1": {
+      "file": "foto-05-1-a492a2760a37f7a8b36c80e8.bin",
+      "type": "image/jpeg"
+    },
+    "05-2": {
+      "file": "foto-05-2-e6e07453febdf747e8ea7198.bin",
+      "type": "image/jpeg"
+    },
+    "05-3": {
+      "file": "foto-05-3-4553f869657dce98284d9f8f.bin",
+      "type": "image/jpeg"
+    },
+    "06-1": {
+      "file": "foto-06-1-896634663dc2927f57e97d59.bin",
+      "type": "image/jpeg"
+    },
+    "06-2": {
+      "file": "foto-06-2-dba25e81d16a24565de19376.bin",
+      "type": "image/jpeg"
+    },
+    "06-3": {
+      "file": "foto-06-3-16ee193b40bea0c166739b7a.bin",
+      "type": "image/jpeg"
+    },
+    "07-1": {
+      "file": "foto-07-1-f3f01b595eb7443ea7d4088c.bin",
+      "type": "image/jpeg"
+    },
+    "07-2": {
+      "file": "foto-07-2-aa7a359d81d27c85543b9b11.bin",
+      "type": "image/jpeg"
+    },
+    "07-3": {
+      "file": "foto-07-3-b940aba458b5a77b73ea9f49.bin",
+      "type": "image/jpeg"
+    },
+    "08-1": {
+      "file": "foto-08-1-6087fbec755089189a313147.bin",
+      "type": "image/jpeg"
+    },
+    "08-2": {
+      "file": "foto-08-2-fb0c69b73f1ca52133f88c83.bin",
+      "type": "image/jpeg"
+    },
+    "08-3": {
+      "file": "foto-08-3-7cec24877533192868f559e4.bin",
+      "type": "image/jpeg"
+    },
+    "09-1": {
+      "file": "foto-09-1-9061683e88016c7db040b9bd.bin",
+      "type": "image/jpeg"
+    },
+    "09-2": {
+      "file": "foto-09-2-0b901ca880894d72e0a8e8d3.bin",
+      "type": "image/jpeg"
+    },
+    "09-3": {
+      "file": "foto-09-3-6dc61dd55bcf7493da4e512b.bin",
+      "type": "image/jpeg"
+    },
+    "10-1": {
+      "file": "foto-10-1-938dc30a69edd4d8d1fea151.bin",
+      "type": "image/jpeg"
+    },
+    "10-2": {
+      "file": "foto-10-2-276ea7f087532a40dcd70df2.bin",
+      "type": "image/jpeg"
+    },
+    "10-3": {
+      "file": "foto-10-3-edfa2ac52aad6371917a4766.bin",
+      "type": "image/jpeg"
+    },
+    "11-1": {
+      "file": "foto-11-1-2afbf2441f0f33b3efcca054.bin",
+      "type": "image/jpeg"
+    },
+    "11-2": {
+      "file": "foto-11-2-7ec87977c9ee23ac8398d163.bin",
+      "type": "image/jpeg"
+    },
+    "11-3": {
+      "file": "foto-11-3-0808d187d69f7c79560e8b3f.bin",
+      "type": "image/jpeg"
+    },
+    "12-1": {
+      "file": "foto-12-1-9f7f5f413d2e7b610f2310a5.bin",
+      "type": "image/jpeg"
+    },
+    "12-2": {
+      "file": "foto-12-2-bf61d4a3ea25d6e40335185d.bin",
+      "type": "image/jpeg"
+    },
+    "12-3": {
+      "file": "foto-12-3-abdbb09e76cde5fb5dd3c0c6.bin",
+      "type": "image/jpeg"
+    },
+    "13-1": {
+      "file": "foto-13-1-4e5d313f64ec41b138da3746.bin",
+      "type": "image/jpeg"
+    },
+    "13-2": {
+      "file": "foto-13-2-9b5ecb330d167344b31006ca.bin",
+      "type": "image/jpeg"
+    },
+    "13-3": {
+      "file": "foto-13-3-f2f294b2482f5010a0ae149b.bin",
+      "type": "image/jpeg"
+    },
+    "14-1": {
+      "file": "foto-14-1-fd696bf7207a1a254de07a4e.bin",
+      "type": "image/jpeg"
+    },
+    "14-2": {
+      "file": "foto-14-2-ef62463e15f7f59981a86aaa.bin",
+      "type": "image/jpeg"
+    },
+    "14-3": {
+      "file": "foto-14-3-c00374861d1b8a3b04702b8e.bin",
+      "type": "image/jpeg"
+    },
+    "15-1": {
+      "file": "foto-15-1-65b6d3d24930832eace16222.bin",
+      "type": "image/jpeg"
+    },
+    "15-2": {
+      "file": "foto-15-2-748d3f028854c2e6b51f09f3.bin",
+      "type": "image/jpeg"
+    },
+    "15-3": {
+      "file": "foto-15-3-30e40ddf323264290ec33eb3.bin",
+      "type": "image/jpeg"
+    },
+    "16-1": {
+      "file": "foto-16-1-236f8196224b2d1b0adbaa3d.bin",
+      "type": "image/jpeg"
+    },
+    "16-2": {
+      "file": "foto-16-2-99ca6528caa0d8c547d8c7a7.bin",
+      "type": "image/jpeg"
+    },
+    "16-3": {
+      "file": "foto-16-3-ed3d4c57fd3626b7f3c55175.bin",
+      "type": "image/jpeg"
+    },
+    "17-1": {
+      "file": "foto-17-1-edde2269e47b24683adc2a53.bin",
+      "type": "image/jpeg"
+    },
+    "17-2": {
+      "file": "foto-17-2-b68c56173c916aeb56bcf22c.bin",
+      "type": "image/jpeg"
+    },
+    "17-3": {
+      "file": "foto-17-3-ae92a86aabbdbefd2a50293a.bin",
+      "type": "image/jpeg"
+    },
+    "18-1": {
+      "file": "foto-18-1-320dc173d263e8f420bf29be.bin",
+      "type": "image/jpeg"
+    },
+    "18-2": {
+      "file": "foto-18-2-9067498510a88316f46b66df.bin",
+      "type": "image/jpeg"
+    },
+    "18-3": {
+      "file": "foto-18-3-812d01390699438a974624b8.bin",
+      "type": "image/jpeg"
+    },
+    "19-1": {
+      "file": "foto-19-1-598883ea1d71c802262f76fd.bin",
+      "type": "image/jpeg"
+    },
+    "19-2": {
+      "file": "foto-19-2-77759321057ebc809ac76d2d.bin",
+      "type": "image/jpeg"
+    },
+    "19-3": {
+      "file": "foto-19-3-211ca773fb6c05b8add9497a.bin",
+      "type": "image/jpeg"
+    },
+    "20-1": {
+      "file": "foto-20-1-886cbaf20430546e196400e2.bin",
+      "type": "image/jpeg"
+    },
+    "20-2": {
+      "file": "foto-20-2-d7c953bbab0892b2e11c7cf5.bin",
+      "type": "image/jpeg"
+    },
+    "20-3": {
+      "file": "foto-20-3-a999b0e7279be472e9663713.bin",
+      "type": "image/jpeg"
+    },
+    "21-1": {
+      "file": "foto-21-1-7f0b5f7ff3b460c1d801740d.bin",
+      "type": "image/jpeg"
+    },
+    "21-2": {
+      "file": "foto-21-2-ff1702b47f54d75b018f172a.bin",
+      "type": "image/jpeg"
+    },
+    "21-3": {
+      "file": "foto-21-3-505b02973c4f219eec359ff1.bin",
+      "type": "image/jpeg"
+    },
+    "22-1": {
+      "file": "foto-22-1-3f32da6500aaa41b53d2563e.bin",
+      "type": "image/jpeg"
+    },
+    "22-2": {
+      "file": "foto-22-2-e28a2fcc281f40b9ace5110c.bin",
+      "type": "image/jpeg"
+    },
+    "22-3": {
+      "file": "foto-22-3-1b73e0fe9b853211f6b1bcd2.bin",
+      "type": "image/jpeg"
+    },
+    "23-1": {
+      "file": "foto-23-1-3f65ed2b8b087ba5b4ea5970.bin",
+      "type": "image/jpeg"
+    },
+    "23-2": {
+      "file": "foto-23-2-2f2d3dd0b2a7a91aefd184b2.bin",
+      "type": "image/jpeg"
+    },
+    "23-3": {
+      "file": "foto-23-3-87c8b727d8159e3b24fc204d.bin",
+      "type": "image/jpeg"
+    },
+    "24-1": {
+      "file": "foto-24-1-f36df452597447ecf4b99807.bin",
+      "type": "image/jpeg"
+    },
+    "24-2": {
+      "file": "foto-24-2-24ba4ad33ea605982ffa01a4.bin",
+      "type": "image/jpeg"
+    },
+    "24-3": {
+      "file": "foto-24-3-31090b55e14557f311adcda4.bin",
+      "type": "image/jpeg"
+    },
+    "25-1": {
+      "file": "foto-25-1-3d04bd503623fc4cc5bfd2dd.bin",
+      "type": "image/jpeg"
+    },
+    "25-2": {
+      "file": "foto-25-2-7d3c197e8a411fabf026b85f.bin",
+      "type": "image/jpeg"
+    },
+    "25-3": {
+      "file": "foto-25-3-66451e8dcd126df2fd0e18ca.bin",
+      "type": "image/jpeg"
+    },
+    "home-1": {
+      "file": "foto-home-1-79a079f44096f63f40fa08f6.bin",
+      "type": "image/jpeg"
+    },
+    "home-2": {
+      "file": "foto-home-2-f32b245d675f06c8a6a78396.bin",
+      "type": "image/jpeg"
+    },
+    "home-3": {
+      "file": "foto-home-3-1635d73400ddaedf0449b78c.bin",
+      "type": "image/jpeg"
+    }
+  }
 }

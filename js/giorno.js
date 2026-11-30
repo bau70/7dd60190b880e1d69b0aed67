@@ -5,8 +5,9 @@ if (!Number.isInteger(day) || day < 1 || day > 25) {
   renderDay(day);
 }
 
-function renderDay(g) {
+async function renderDay(g) {
   const data = CONFIG.giorni[g] || {};
+  const key = dayKey(g); // se arriva dal QR viene ricordata subito
   document.title = `${longDate(g)} · Il nostro Avvento`;
   document.getElementById("weekday").textContent = weekday(g);
   document.getElementById("date").textContent = longDate(g);
@@ -14,25 +15,32 @@ function renderDay(g) {
   setNav("prev", g - 1);
   setNav("next", g + 1);
 
-  if (isLocked(g)) {
-    const days = Math.ceil((dayDate(g) - new Date()) / 86400000);
-    document.getElementById("locked").hidden = false;
-    document.getElementById("locked-title").textContent = `Si apre il ${longDate(g)}`;
-    document.getElementById("locked-text").textContent =
-      days === 1 ? "Manca solo un giorno." : `Mancano ${days} giorni.`;
+  let locked;
+  try {
+    locked = await isLocked(g);
+  } catch {
+    showClosed("Serve la connessione", "Non riesco a controllare la data. Ricarica la pagina.");
+    return;
+  }
+  if (locked) {
+    const days = await daysUntil(g);
+    showClosed(`Si apre il ${longDate(g)}`,
+      `${days === 1 ? "Manca solo un giorno." : `Mancano ${days} giorni.`} Niente sbirciatine.`);
+    return;
+  }
+  if (!key) {
+    showClosed("Cerca il bigliettino",
+      `Inquadra il QR del ${longDate(g)} per aprire questa casella.`);
     return;
   }
 
   document.getElementById("content").hidden = false;
   document.getElementById("title").textContent = data.titolo || `Casella numero ${g}`;
-  document.getElementById("message").textContent =
-    data.messaggio || `Un pensiero per te, ${CONFIG.nomeLei}.`;
-  document.getElementById("signature").textContent = CONFIG.firma;
 
-  const player = setupVideo(g, data);
+  const player = setupVideo(g, data, key);
 
   const photos = document.getElementById("photos");
-  [1, 2, 3].forEach((i) => photos.append(photoSlot(`${pad(g)}-${i}`, i)));
+  [1, 2, 3].forEach((i) => photos.append(photoSlot(`${pad(g)}-${i}`, i, key)));
 
   const gift = document.getElementById("gift");
   gift.addEventListener("click", () => {
@@ -44,10 +52,18 @@ function renderDay(g) {
     player.opened = true;
     if (player.video) player.video.play().catch(() => {});
     else if (player.youtube) frame.querySelector("iframe").src += "&autoplay=1";
+    // La casella risulta aperta solo se il contenuto si è davvero sbloccato.
+    player.ready.then(() => markOpened(g)).catch(() => {});
     frame.focus();
   });
 
   revealOnScroll();
+}
+
+function showClosed(title, text) {
+  document.getElementById("locked").hidden = false;
+  document.getElementById("locked-title").textContent = title;
+  document.getElementById("locked-text").textContent = text;
 }
 
 function setNav(id, g) {
@@ -65,7 +81,7 @@ function youtubeId(url) {
   return match ? match[1] : null;
 }
 
-function setupVideo(g, data) {
+function setupVideo(g, data, key) {
   const frame = document.getElementById("video-frame");
   const id = data.youtube && youtubeId(data.youtube);
 
@@ -76,7 +92,7 @@ function setupVideo(g, data) {
     iframe.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
     iframe.allowFullscreen = true;
     frame.append(iframe);
-    return { youtube: true };
+    return { youtube: true, ready: Promise.resolve() };
   }
 
   const player = { opened: false };
@@ -87,13 +103,9 @@ function setupVideo(g, data) {
     frame.replaceChildren(box);
   };
 
-  if (!KEY) {
-    notice("Inquadra il QR del bigliettino<br>per vedere il video e le foto.");
-    return player;
-  }
   notice("Sto scartando il tuo video...");
 
-  manifest.then(async (list) => {
+  player.ready = manifest.then(async (list) => {
     const entry = list.video[pad(g)];
     if (!entry) {
       notice("Il video di oggi sta arrivando.<br>Torna tra poco!");
@@ -104,11 +116,12 @@ function setupVideo(g, data) {
     video.playsInline = true;
     video.preload = "metadata";
     video.addEventListener("error", () => notice("Questo telefono non riesce a riprodurre il video."));
-    video.src = await decryptFile(entry);
+    video.src = await decryptFile(entry, key);
     frame.replaceChildren(video);
     player.video = video;
     if (player.opened) video.play().catch(() => {});
-  }).catch(() => notice("Non riesco ad aprire il video.<br>Inquadra di nuovo il QR o ricarica la pagina."));
+  });
+  player.ready.catch(() => notice("Non riesco ad aprire il video.<br>Inquadra di nuovo il QR o ricarica la pagina."));
 
   return player;
 }
