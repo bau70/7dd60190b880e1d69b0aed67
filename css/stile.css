@@ -56,6 +56,7 @@ h2 { font-size: 1.7rem; margin: 40px 0 20px; }
 
 .hero { text-align: center; padding: 16px 0 8px; animation: pop .8s cubic-bezier(.2, 1.4, .4, 1) backwards; }
 .hero .subtitle { margin: 12px 0 24px; }
+.test-banner { padding: 8px 16px; border-radius: 999px; background: var(--green); color: var(--white); font-weight: 700; text-align: center; }
 .nowrap { white-space: nowrap; }
 .white-heart { width: .95em; height: .95em; vertical-align: -.12em; fill: var(--white); stroke: var(--red); stroke-width: 1; filter: drop-shadow(0 2px 4px rgba(var(--red-rgb), .35)); }
 .kitty { width: min(230px, 58vw); height: auto; filter: drop-shadow(0 10px 14px rgba(var(--red-rgb), .22)); animation: float 4s ease-in-out infinite; }

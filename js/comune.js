@@ -65,8 +65,19 @@ const isoDay = (g) => `${CONFIG.anno}-12-${pad(g)}`;
 // Se la data non si riesce a controllare, la casella resta chiusa.
 async function isLocked(g) {
   if (!CONFIG.bloccaGiorniFuturi || PREVIEW) return false;
-  return (await today) < isoDay(g);
+  const now = await today;
+  if (isTestDay(now)) return false;
+  return now < isoDay(g);
 }
+const isTestDay = (now) => Boolean(CONFIG.provaFinoAl) && now <= CONFIG.provaFinoAl;
+// Un avviso ricorda che le date sono sbloccate.
+today.then((now) => {
+  if (!isTestDay(now)) return;
+  const banner = document.createElement("p");
+  banner.className = "test-banner";
+  banner.textContent = "Modalità di prova: tutte le caselle sono sbloccate";
+  document.querySelector("main").prepend(banner);
+}).catch(() => {});
 const daysUntil = async (g) => Math.round((Date.parse(isoDay(g)) - Date.parse(await today)) / 86400000);
 
 // Elenco dei file cifrati, creato da prepara.command.
