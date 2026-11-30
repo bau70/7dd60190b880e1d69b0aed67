@@ -11,7 +11,7 @@ const CONFIG = {
 
   // FASE DI PROVA: fino a questa data compresa (ora italiana) tutte le caselle si aprono
   // col loro QR. Dal giorno dopo il blocco torna da solo. Lascia "" per spegnerla.
-  provaFinoAl: "2026-11-30",
+  provaFinoAl: "",
 
   // Un blocco per giorno. Campi facoltativi:
   //   youtube: "link del video non in elenco"  (al posto del file in video/)

@@ -179,6 +179,13 @@ footer { margin-top: 48px; }
 .qr-sheet svg { width: 34mm; height: 34mm; }
 .qr-sheet a { font: 600 3.5mm var(--font-title); color: var(--ink); }
 
+/* A schermo i QR sono più grandi, per inquadrarli bene col telefono */
+@media screen {
+  .qr-sheet { grid-template-columns: repeat(auto-fill, 62mm); gap: 16px; padding-bottom: 48px; }
+  .qr-sheet li { width: 62mm; height: 72mm; }
+  .qr-sheet svg { width: 56mm; height: 56mm; }
+}
+
 @page { size: A4; margin: 8mm; }
 @media print {
   .qr-toolbar { display: none; }
